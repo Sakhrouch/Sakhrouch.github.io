@@ -373,9 +373,9 @@ body{position:relative}
 .proj .proj-info h3{font-size:clamp(30px,3.2vw,46px);margin:12px 0 10px}
 .proj .proj-info p{font-size:16px}
 .proj .proj-info::before{position:absolute;top:26px;right:32px;font-family:var(--display);font-size:64px;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.28)}
-.proj[data-id=mind]{order:1}.proj[data-id=vr]{order:2}.proj[data-id=rouh]{order:3}.proj[data-id=bct]{order:4}.proj[data-id=makina]{order:5}
-.proj[data-id=mind] .proj-info::before{content:"01"}.proj[data-id=vr] .proj-info::before{content:"02"}.proj[data-id=rouh] .proj-info::before{content:"03"}.proj[data-id=bct] .proj-info::before{content:"04"}.proj[data-id=makina] .proj-info::before{content:"05"}
-.proj[data-id=vr] .visual,.proj[data-id=bct] .visual{order:2;border-right:0;border-left:1px solid var(--line)}
+.proj[data-id=mind]{order:1}.proj[data-id=vr]{order:2}.proj[data-id=rouh]{order:3}.proj[data-id=bct]{order:4}.proj[data-id=makina]{order:5}.proj[data-id=carly]{order:6}
+.proj[data-id=mind] .proj-info::before{content:"01"}.proj[data-id=vr] .proj-info::before{content:"02"}.proj[data-id=rouh] .proj-info::before{content:"03"}.proj[data-id=bct] .proj-info::before{content:"04"}.proj[data-id=makina] .proj-info::before{content:"05"}.proj[data-id=carly] .proj-info::before{content:"06"}
+.proj[data-id=vr] .visual,.proj[data-id=bct] .visual,.proj[data-id=carly] .visual{order:2;border-right:0;border-left:1px solid var(--line)}
 .proj .stage .mock-browser{max-width:88%}
 .proj .stage.phones{gap:18px}.proj .stage.phones .mock-phone{height:78%}
 .proj .proj-info>div>.mono:first-child{display:block;padding-right:76px}
@@ -700,7 +700,7 @@ body{position:relative}
       <a href="assets/CV-Aymen-Sakhri.pdf" download class="btn btn-ghost">Télécharger le CV ↓</a>
     </div>
     <div class="hero-meta">
-      <div><b>5</b><span class="mono">projets UI/UX</span></div>
+      <div><b>6</b><span class="mono">projets UI/UX</span></div>
       <div><b>BCT</b><span class="mono">stage PFE 2026</span></div>
       <div><b>TB</b><span class="mono">mention, ISAMM</span></div>
       <div><b class="grad">NG</b><span class="mono">Angular, en production</span></div>
@@ -793,7 +793,7 @@ body{position:relative}
 <section class="wrap" id="work">
   <div class="sec-head">
     <div><p class="mono">01 / Projets sélectionnés</p><h2 class="reveal">Du problème<br><span class="grad">à l'interface.</span></h2></div>
-    <p class="reveal">Cinq projets, cinq contextes : le bien-être étudiant, l'événementiel, le commerce, la supervision bancaire et la location. Cliquez sur un projet pour lire son étude de cas.</p>
+    <p class="reveal">Six projets, six contextes : le bien-être étudiant, l'événementiel, le commerce, la supervision bancaire, la location et l'automobile. Cliquez sur un projet pour lire son étude de cas.</p>
   </div>
 
   <div class="projects">
@@ -870,6 +870,15 @@ body{position:relative}
       <div class="proj-info">
         <div><span class="mono">Location · Web · 2026 · <span style="color:var(--sun)">En cours</span></span><h3>Makina</h3><p>Louer engins, camions, caravanes et matériel agricole partout en Tunisie.</p>
           <div class="tags"><span class="tag">UI web</span><span class="tag">Direction artistique</span><span class="tag">Marketplace</span></div></div>
+        <span class="arrow">→</span>
+      </div>
+    </button>
+
+    <button class="proj big reveal" data-id="carly">
+      <div class="visual" style="background:#0B0B0C"></div>
+      <div class="proj-info">
+        <div><span class="mono">App mobile · IA · 2026 · <span style="color:var(--sun)">Prototype jouable</span></span><h3>CARLY AI</h3><p>Un mécanicien dans la poche : diagnostic OBD2, suivi en direct et réponses de l'IA en mots simples.</p>
+          <div class="tags"><span class="tag">UI mobile</span><span class="tag">Motion design</span><span class="tag">IA</span><span class="tag">Abonnement</span><span class="tag">FR · AR · EN</span></div></div>
         <span class="arrow">→</span>
       </div>
     </button>
@@ -1016,7 +1025,14 @@ const CASES={
     context:"Un événement dédié au margoum, le tissage traditionnel de Gabès et d'Oudhref : 30 stands, 25 ateliers, des centaines de visiteurs. L'enjeu : permettre de réserver son billet, de s'orienter sur place et de vivre l'artisanat autrement qu'en simple spectateur.",
     did:["Onboarding immersif qui met en avant les artisanes et leur savoir-faire dès le premier écran","Accueil centré sur l'événement : statut en direct, stands, ateliers et programme jour par jour","Billetterie mobile : réservation et billet avec code-barres et période de validité","Porte-clés NFC connecté pour suivre sa progression dans les stands visités","Navigation en réalité augmentée : un guidage pas à pas, avec la distance restante, jusqu'au stand ou à l'objet recherché","Une identité visuelle glassmorphism bleue, cohérente sur tous les écrans"],
     out:"Un parcours complet, de la découverte à la visite sur place, qui relie l'artisanat traditionnel tunisien à la technologie immersive.",
-    tools:["Figma","Prototypage mobile","Réalité augmentée","NFC"]}
+    tools:["Figma","Prototypage mobile","Réalité augmentée","NFC"]},
+  carly:{tag:"Prototype interactif · 2026",title:"CARLY AI : comprendre sa voiture sans être mécanicien",
+    meta:[["Type","App mobile iOS"],["Rôle","Designer UI/UX"],["Langues","FR · AR · EN"]],
+    context:"Quand un voyant s'allume, la plupart des conducteurs ne savent ni s'ils peuvent continuer à rouler, ni combien la réparation va coûter. CARLY AI lit les données de la voiture via un boîtier Bluetooth OBD2 et les traduit en mots simples, avec un mécanicien IA pour répondre aux questions.",
+    did:["Onboarding court : langue, compte (e-mail, téléphone +216 avec code SMS, Apple ou Google), puis choix parmi 40 marques et 337 modèles","Tableau de bord : un score de santé, les indicateurs clés et un diagnostic rapide de 38 systèmes","Mécanicien IA : réponses basées sur les scans, cause probable, coût estimé en TND et consignes de sécurité","Suivi en direct : vitesse, régime, températures et graphique des 60 dernières secondes","Entretien : plan selon le kilométrage, carnet avec saisie vocale et rappels","Alertes classées par gravité, et carte des garages et des pièces détachées à proximité","Abonnement CARLY Pro à 9,9 TND/mois : le paywall s'ouvre au moment où l'on touche une fonction Pro","Motion inspirée des principes d'Apple : transitions de navigation iOS, retour par glissement depuis le bord, bottom sheets à ressort, respect de « Réduire les animations »","Interface trilingue, avec l'arabe de droite à gauche (RTL)"],
+    out:"Un prototype jouable de bout en bout, de l'installation au diagnostic, qui donne au conducteur une réponse claire au lieu d'un code d'erreur.",
+    tools:["Prototype HTML/CSS/JS","Motion design","Apple HIG","RTL"],
+    demo:"carly/"}
 };
 /* MEDIA: drop exported Figma screens in assets/projects/ and list them here.
    type "desktop" = browser mockup, "mobile" = phone mockup. The first desktop image is the card cover. */
@@ -1052,7 +1068,16 @@ const MEDIA={
     {src:"assets/projects/event-1.webp",type:"mobile",caption:"Onboarding : les artisanes et le savoir-faire du margoum, dès le premier écran"},
     {src:"assets/projects/event-2.webp",type:"mobile",caption:"Accueil : statut de l'événement en direct, programme par jour et porte-clés NFC connecté"},
     {src:"assets/projects/event-3.png",type:"mobile",caption:"Billetterie : billet mobile avec code-barres et période de validité"},
-    {src:"assets/projects/event-4.png",type:"mobile",caption:"Réalité augmentée : guidage pas à pas jusqu'à l'élément recherché"}]}
+    {src:"assets/projects/event-4.png",type:"mobile",caption:"Réalité augmentée : guidage pas à pas jusqu'à l'élément recherché"}]},
+  carly:{url:"carly.app",images:[
+    {src:"assets/projects/carly-splash.webp",type:"mobile",caption:"Accueil : la promesse en une phrase, « Votre voiture, comprise »"},
+    {src:"assets/projects/carly-dashboard.webp",type:"mobile",caption:"Tableau de bord : score de santé, indicateurs clés et diagnostic rapide"},
+    {src:"assets/projects/carly-live.webp",type:"mobile",caption:"Suivi en direct : vitesse, régime et capteurs comparés à leur plage normale"},
+    {src:"assets/projects/carly-ai.webp",type:"mobile",caption:"Mécanicien IA : cause probable, coût estimé et suggestions de réponse"},
+    {src:"assets/projects/carly-diagnostics.webp",type:"mobile",caption:"Diagnostic : 38 systèmes analysés, défauts localisés sur la voiture"},
+    {src:"assets/projects/carly-maintenance.webp",type:"mobile",caption:"Entretien : prochaine intervention selon le kilométrage, et carnet"},
+    {src:"assets/projects/carly-garages.webp",type:"mobile",caption:"Garages et pièces à proximité, classés selon la voiture du conducteur"},
+    {src:"assets/projects/carly-paywall.webp",type:"mobile",caption:"CARLY Pro : un abonnement mensuel proposé au moment où il sert"}]}
 };
 /* one colour scene per project, taken from each project's own palette */
 const SCENES={
@@ -1060,7 +1085,8 @@ const SCENES={
   vr:{bg:'linear-gradient(150deg,#2f6fd6,#121a5c)',ink:'rgba(255,255,255,.16)',word:'MARGOUM',chip:['AR','navigation guidée']},
   rouh:{bg:'linear-gradient(150deg,#efe4d3,#cdb79a)',ink:'#3b2a1a',word:'روح',chip:['5 écrans','accueil → paiement'],light:true},
   bct:{bg:'linear-gradient(150deg,#1d3a6e,#0a1630)',ink:'rgba(255,255,255,.1)',word:'BCT',chip:['Angular','Figma → code']},
-  makina:{bg:'linear-gradient(150deg,#8DF109,#3f7a00)',ink:'#0b1a00',word:'MAKINA',chip:['24','gouvernorats']}
+  makina:{bg:'linear-gradient(150deg,#8DF109,#3f7a00)',ink:'#0b1a00',word:'MAKINA',chip:['24','gouvernorats']},
+  carly:{bg:'linear-gradient(150deg,#26262b,#07070A)',ink:'rgba(214,242,92,.14)',word:'CARLY',chip:['38','systèmes analysés']}
 };
 const browser=(im,url)=>`<div class="mock-browser"><div class="mb-bar"><i></i><i></i><i></i><span class="mb-url">${url}</span></div><div class="mb-screen"><img src="${im.src}" alt="${im.caption||''}" loading="lazy"></div></div>`;
 const phone=im=>`<img class="phone-shot" src="${im.src}" alt="${im.caption||''}" loading="lazy">`;
@@ -1113,6 +1139,7 @@ document.querySelectorAll('.proj').forEach(card=>card.addEventListener('click',(
     <h4>Résultat</h4><p style="color:#dcd6ec">${c.out}</p>
     ${c.tools?`<h4>Outils</h4><div class="tools">${c.tools.map(t=>`<span class="pill">${t}</span>`).join('')}</div>`:''}
     ${c.code?`<a class="btn btn-primary" style="margin-top:22px" href="${c.code}" target="_blank" rel="noopener">Voir le code Angular sur GitHub ↗</a>`:''}
+    ${c.demo?`<a class="btn btn-primary" style="margin-top:22px" href="${c.demo}" target="_blank" rel="noopener">Essayer le prototype ↗</a>`:''}
     <p class="note">Prototype et présentation complète sur <a href="https://www.behance.net/Aymensakhri" target="_blank" rel="noopener" class="grad" style="font-weight:600">Behance ↗</a></p>`;
   dlg.showModal(); go(0);
 }));
